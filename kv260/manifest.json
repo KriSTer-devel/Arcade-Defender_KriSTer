@@ -1,0 +1,23 @@
+{
+  "core_id": "defender",
+  "krister_repo": "https://github.com/KriSTer-devel/Arcade-Defender_KriSTer",
+  "name": "Defender",
+  "category": "Arcade",
+  "upstream_repo": "https://github.com/MiSTer-devel/Arcade-Defender_MiSTer.git",
+  "upstream_commit": "42bfefc8ab777a3ab3de3d48f8688c4564095246",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_defender_kv260.tcl",
+  "rtl_file_count": 7,
+  "pll": {
+    "vco_mhz": 850.0,
+    "err_pct": 12.1023,
+    "mult_f": 17.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 17.75,
+    "clk1_divide": 35,
+    "clk2_divide": 128
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "292x240 @ 60.09 Hz, AXI_ERR=0"
+}
